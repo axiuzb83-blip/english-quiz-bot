@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is the plural of child?",
+    "options": ["Childs", "Children", "Childes", "Child"],
+    "correct_option": 1
+  },
+  {
+    "question": "Choose the correct form: He _____ football.",
+    "options": ["play", "plays", "playing", "played"],
+    "correct_option": 1
+  },
+  {
+    "question": "What is the past tense of go?",
+    "options": ["Goed", "Gone", "Went", "Going"],
+    "correct_option": 2
+  }
+]
